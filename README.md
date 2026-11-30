@@ -111,6 +111,23 @@ Implemented AWS infrastructure monitoring, configured CloudWatch alarms, diagnos
 [View Project](./day-10-cloudwatch-monitoring)
 
 
+## Day 11 — Terraform & AWS Networking
+
+Automated the provisioning of AWS networking infrastructure using Terraform. Successfully deployed, verified, and destroyed eight AWS networking resources while resolving authentication and credential configuration issues.
+
+**Skills Demonstrated:**
+- Infrastructure as Code (IaC)
+- Terraform AWS Provider
+- VPC and subnet provisioning
+- Internet Gateways and route tables
+- AWS CLI authentication and IAM assumed roles
+- Cloud troubleshooting
+- Terraform state and lifecycle management
+
+[View Day 11 Project](./day-11-terraform-networking/)
+
+
+
 ## 💻 Tools and Technologies
 
 AWS | Terraform | Ubuntu Linux | Bash | GitHub | Windows PowerShell | HTML
