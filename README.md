@@ -127,6 +127,23 @@ Automated the provisioning of AWS networking infrastructure using Terraform. Suc
 [View Day 11 Project](./day-11-terraform-networking/)
 
 
+## Day 12 — Cloud & Linux Troubleshooting
+
+Performed hands-on Linux system diagnostics and resolved simulated application incidents using structured troubleshooting, root cause analysis, and remediation techniques.
+
+**Skills Demonstrated:**
+- Linux system administration
+- CPU, memory, and disk diagnostics
+- Process management
+- File permission troubleshooting
+- Network and port diagnostics
+- DNS resolution
+- HTTP error remediation
+- Application log analysis
+- Incident documentation
+
+[View Day 12 Project](./day-12-troubleshooting/)
+
 
 ## 💻 Tools and Technologies
 
