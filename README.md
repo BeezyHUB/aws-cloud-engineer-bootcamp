@@ -6,6 +6,37 @@ This repository documents my hands-on learning journey through AWS cloud infrast
 
 My goal is to build practical cloud engineering skills through projects, technical documentation, and troubleshooting.
 
+## Featured Project — AWS Cloud Engineering Capstone
+
+### Cloud-Ready Restaurant Website
+
+A comprehensive cloud engineering capstone combining
+AWS infrastructure design, Terraform, Linux administration,
+networking, security, monitoring, Bash automation,
+and incident recovery.
+
+### Technical Achievements
+
+- Provisioned and destroyed 8 AWS networking resources
+  using Terraform.
+- Designed two AWS website hosting architectures.
+- Designed a multi-AZ high-availability environment.
+- Configured and validated CloudWatch monitoring.
+- Developed 10 Bash automation scripts.
+- Verified automated health monitoring and persistent logging.
+- Simulated, diagnosed, and recovered from a local service outage.
+- Developed a documented infrastructure troubleshooting runbook.
+
+### Capstone Deliverables
+
+- [Final Capstone Project](./day-14-capstone/)
+- [Architecture Diagrams](./day-14-capstone/README.md#architecture-1--static-website)
+- [Infrastructure Troubleshooting Runbook](./day-14-capstone/RUNBOOK.md)
+
+The portfolio distinguishes live AWS implementations,
+local demonstrations, and proposed architectures.
+
+
 ## 🛠️ Technical Skills
 
 - **Cloud Platform:** Amazon Web Services (AWS)
@@ -144,6 +175,20 @@ Performed hands-on Linux system diagnostics and resolved simulated application i
 
 [View Day 12 Project](./day-12-troubleshooting/)
 
+| 13 | Bash Scripting & Automation | [View Project](./day-13-bash-automation/) |
+
+### Day 13 — Bash Scripting & Automation
+
+- Developed 10 Bash scripts for system administration and monitoring.
+- Implemented variables, conditional statements, loops, and reusable functions.
+- Configured automated memory and disk utilization checks.
+- Implemented persistent logging and Cron scheduling.
+- Verified 55 automated monitoring reports.
+- Documented execution procedures and monitoring thresholds.
+
+[View Day 13 Project](./day-13-bash-automation/)
+
+| 14 | Final AWS Cloud Engineering Capstone | [View Project](./day-14-capstone/) |
 
 ## 💻 Tools and Technologies
 
